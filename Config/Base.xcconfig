@@ -5,9 +5,11 @@
 // your own team to build for a device or to archive.
 
 MARKETING_VERSION = 1.3.0
-CURRENT_PROJECT_VERSION = 5
+CURRENT_PROJECT_VERSION = 6
 
-OPENSCREENS_BUNDLE_ID = com.burakgon.openscreens
+// Asif's TestFlight build: bundle ID and team are his; the code is Burak Goncu's (MIT).
+OPENSCREENS_BUNDLE_ID = com.asifalfheim.openscreens
+DEVELOPMENT_TEAM = YSAS3BSKVC
 OPENSCREENS_APP_GROUP = group.$(OPENSCREENS_BUNDLE_ID)
 
 SWIFT_VERSION = 6.0

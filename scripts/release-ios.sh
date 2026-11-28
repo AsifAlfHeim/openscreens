@@ -21,7 +21,7 @@ cd "$(dirname "$0")/.."
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
-TEAM=$(sed -n 's/^DEVELOPMENT_TEAM *= *//p' Config/Signing.xcconfig | head -1)
+TEAM=$(cat Config/Base.xcconfig Config/Signing.xcconfig 2>/dev/null | sed -n "s/^DEVELOPMENT_TEAM *= *//p" | head -1)
 [ -n "$TEAM" ] || { echo "Set DEVELOPMENT_TEAM in Config/Signing.xcconfig first." >&2; exit 1; }
 
 echo "Archiving..."

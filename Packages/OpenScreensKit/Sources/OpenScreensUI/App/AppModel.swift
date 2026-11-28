@@ -41,7 +41,9 @@ public final class AppModel {
     @ObservationIgnored private var settingsTask: Task<Void, Never>?
     #if os(macOS)
     /// Finds and installs updates, and tells ``updates`` where they stand.
+    #if canImport(Sparkle)
     @ObservationIgnored private var updater: SparkleUpdater?
+    #endif
     #endif
 
     /// A link waiting to be opened. Set from wherever the request arrives —
@@ -109,7 +111,7 @@ public final class AppModel {
         updates.isBusy = { [sessions] in
             sessions.sessions.contains { $0.isConnected }
         }
-        #if os(macOS)
+        #if os(macOS) && canImport(Sparkle)
         updater = SparkleUpdater(model: updates, isIsolated: isIsolated)
         #endif
     }

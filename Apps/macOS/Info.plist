@@ -52,17 +52,5 @@
 	<string>Released under the MIT License.</string>
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>OpenScreens looks for computers on your network that you can connect to, and connects to the ones you choose.</string>
-	<key>SUEnableAutomaticChecks</key>
-	<true/>
-	<key>SUFeedURL</key>
-	<string>https://github.com/burakgon/OpenScreens/releases/latest/download/appcast.xml</string>
-	<key>SUPublicEDKey</key>
-	<string>Zah/FpYMC+ZQbwUw3QUm2F2qbTUb6eO3BWezt2bNKI4=</string>
-	<key>SURequireSignedFeed</key>
-	<true/>
-	<key>SUScheduledCheckInterval</key>
-	<integer>86400</integer>
-	<key>SUVerifyUpdateBeforeExtraction</key>
-	<true/>
 </dict>
 </plist>

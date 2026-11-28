@@ -21,6 +21,11 @@ Raspberry Pi computers through VNC.
 
 </div>
 
+> **About this copy.** This is Asif Khan's build of [burakgon/OpenScreens](https://github.com/burakgon/OpenScreens)
+> by Burak Goncu (MIT, see `LICENSE`), shipped through TestFlight under bundle ID
+> `com.asifalfheim.openscreens`. Features are unchanged; the Mac build is sandboxed and the
+> Sparkle self-updater is left out, because TestFlight delivers updates.
+
 ## What it controls
 
 | Computer | What OpenScreens speaks to it |
